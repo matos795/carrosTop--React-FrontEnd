@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@400;700&display=swap');
+
+:root {
+
+  --bg-collor: #ffffff;
+  --header-bg-collor: #F78B00;
+
+  --searchbar-border: #A7A7A7;
+  --searchbar-placeholder: #A7A7A7;
+  --searchbar-text: #A7A7A7;
+  --searchbar-text-button: #ffffff;
+
+  --collor-btn-blue: #00285F;
+  --collor-btn-text: #ffffff;
+
+  --collor-card-bg: #EDEDED;
+  --collor-card-description: #585858;
+
+  --collor-blue: #00285F;
+}
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto Condensed";
+}
+
+a, a:hover {
+    color: unset;
+    text-decoration: none;
+}
+
+html, body {
+    background-color: var(--bg-collor);
+}
+
+.crt-container {
+    width: 100%;
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+/* -------------------------------------------- */
+/* Header */
+
+header {
+  height: 70px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+
+nav h1 {
+    font-size: 24px;
+    color: var(--collor-blue);
+}
+
+/* ----------------------------------------------- */
+/* Body */
+
+main {
+    padding: 0 10px;
+}
+
+.crt-mb20 {
+    margin-bottom: 20px;
+}
+
+.crt-mt20 {
+    margin-top: 20px;
+}
+
+.crt-mt40 {
+    margin-top: 40px;
+}
+
+/*--------------------------------------------------------------------*/
+/* card styles */
+
+.crt-card {
+    background-color: var(--collor-card-bg);
+    border-radius: 10px;
+    padding: 5px 0;
+}
+
+/*---------------------------------------------------------------------*/
+/* button styles */
+
+.crt-btn {
+    border-radius: 5px;
+    height: 40px;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 0 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

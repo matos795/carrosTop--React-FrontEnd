@@ -1,0 +1,4 @@
+.crt-header-client {
+    background-color: var(--header-bg-collor);
+    color: var(--color-blue);
+}

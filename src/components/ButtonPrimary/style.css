@@ -1,0 +1,6 @@
+.crt-btn-blue {
+    width: 100%;
+    background-color: var(--collor-btn-blue);
+    color: var(--collor-btn-text);
+    border: none;
+}
